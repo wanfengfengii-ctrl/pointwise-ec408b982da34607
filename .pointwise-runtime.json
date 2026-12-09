@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [
+    ["python3", "-c", "import witness"]
+  ],
+  "verify": ["python3", "verify.py"],
+  "demo": ["python3", "demo.py"]
+}
